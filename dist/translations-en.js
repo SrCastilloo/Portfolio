@@ -6,7 +6,7 @@ window.PORTFOLIO_EN = {
   page: [
     ['title', 'text', 'Daniel Castillo — Software brought to life'],
     ['.skip-link', 'text', 'Skip to content'],
-    ['.desktop-nav a[href="#proyectos"]', 'html', 'Projects <span>08</span>'],
+    ['.desktop-nav a[href="#proyectos"]', 'html', 'Projects <span>07</span>'],
     ['.desktop-nav a[href="#sobre-mi"], #mobile-menu a[href="#sobre-mi"]', 'text', 'About me'],
     ['.desktop-nav a[href="#trayectoria"], #mobile-menu a[href="#trayectoria"]', 'text', 'My journey'],
     ['.header-contact', 'html', 'Let’s talk <span aria-hidden="true">↗</span>'],
@@ -29,7 +29,7 @@ window.PORTFOLIO_EN = {
     ['.work .section-heading > .eyebrow', 'text', '01 / WHAT I BUILD'],
     ['#work-title', 'html', 'From idea<br>to <span class="serif-accent">code.</span>'],
     ['.work .heading-line > p', 'html', 'Different challenges. The same curiosity.<br>A selection of projects that put<br class="desktop-break"> my knowledge into practice.'],
-    ['.filter[data-filter="all"]', 'html', 'All <sup>08</sup>'],
+    ['.filter[data-filter="all"]', 'html', 'All <sup>07</sup>'],
     ['.media-robot .media-index', 'text', '01 / FINAL DEGREE PROJECT'],
     ['.media-robot .media-note, .media-vr .media-note', 'text', 'PROJECT ILLUSTRATION'],
     ['.robot-media-label', 'html', 'Beyond<br>the screen.'],
@@ -48,7 +48,6 @@ window.PORTFOLIO_EN = {
     ['[data-project="vr"] h3', 'text', 'Learning inside the lab'],
     ['[data-project="vr"] .project-meta p', 'text', 'Explore, interact and understand in virtual reality.'],
     ['.more-label .eyebrow', 'text', 'MORE IDEAS IN ACTION'],
-    ['[data-project="menu"] .row-title small', 'text', 'Digital menu and admin panel'],
     ['[data-project="nature"] .row-title small', 'text', 'Booking natural spaces'],
     ['[data-project="order"] .row-title small', 'text', 'Complete venue management'],
     ['[data-project="party"] .row-title small', 'text', 'Designing festival experiences'],
@@ -165,19 +164,6 @@ window.PORTFOLIO_EN = {
         'Interaction with the equipment’s controls to understand how it works.'
       ],
       status: 'Winning project developed by a team of seven students.'
-    },
-    menu: {
-      title: 'Punto Cero × La Glotona',
-      label: 'WEB DEVELOPMENT AND DEPLOYMENT',
-      summary: 'A mobile-friendly digital menu with an admin panel to keep the bar’s content up to date.',
-      tags: ['HTML', 'CSS', 'JavaScript', 'Cloudflare Pages', 'Cloudflare D1'],
-      context: 'I designed and developed a mobile-friendly interface organised by category and accessible through a link or QR code. Deployment on Cloudflare Pages and a D1 database make updates available to all customers.',
-      features: [
-        'Digital menu organised by category.',
-        'Protected admin panel.',
-        'Editing of products, prices, photographs and content.',
-        'Deployment on Cloudflare Pages with D1 storage.'
-      ]
     },
     nature: {
       title: 'Natureat',

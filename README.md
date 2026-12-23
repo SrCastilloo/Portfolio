@@ -1,21 +1,30 @@
 # Portfolio de Daniel Castillo Cortijo
 
-Sitio estático en español e inglés. La carpeta `dist` contiene la web completa, las ilustraciones y el CV para publicación. El CV comparte el correo profesional y LinkedIn. El selector ES/EN guarda la preferencia en el navegador.
+Portfolio de desarrollo de software con siete proyectos, filtros, fichas y un CV descargable. El idioma inicial es español y el selector ES/EN guarda tu preferencia en el navegador.
 
-## Publicación en Render
+## Despliegue en Render
 
-1. Crea un repositorio independiente en [GitHub](https://github.com/new). Puedes dejarlo privado. Sube el contenido de esta carpeta y comprueba que `dist/index.html` aparece en la rama `main`. Conserva `dist/assets` y todos los archivos de `dist`.
-2. En el [panel de Render](https://dashboard.render.com/), elige **New → Static Site** y conecta ese repositorio.
-3. Selecciona la rama `main`, deja **Root Directory** vacío y escribe `dist` en **Publish Directory**.
-4. En **Build Command** usa `test -f dist/index.html`. Es una comprobación de que la carpeta se subió en el lugar correcto. El sitio funciona sin compilar ni instalar paquetes.
-5. Pulsa **Deploy Static Site**. Cuando termine, abre la URL que termina en `.onrender.com`. Los cambios que subas a la rama seleccionada se desplegarán automáticamente con la configuración predeterminada.
+Conecta el repositorio `SrCastilloo/Portfolio` en el panel de Render. Puedes usar una de estas configuraciones según el tipo de servicio.
 
-## Comprobaciones
+| Campo | Static Site | Web Service con Docker |
+|---|---|---|
+| Branch | `main` | `main` |
+| Root Directory | Vacío | Vacío |
+| Build Command | `test -f dist/index.html` | El Dockerfile se encarga de preparar la imagen |
+| Publish Directory | `dist` | — |
+| Dockerfile Path | — | `./Dockerfile` |
 
-- La página muestra siete proyectos y el filtro Web & backend muestra cuatro.
-- Cambia de ES a EN y comprueba que puedes abrir una ficha y pasar a la siguiente.
-- Prueba la descarga del CV y revisa el correo y el enlace a LinkedIn.
+Para un sitio nuevo, elige **New → Static Site** y pulsa **Deploy Static Site** tras completar los campos. Si ya tienes un **Web Service** con Docker, usa el servicio existente y despliega la última versión de `main`. El comando del Dockerfile ejecuta `server.mjs`, que escucha en el puerto que le asigna Render.
 
-Para una vista previa local con Node.js, ejecuta `node server.mjs` en esta carpeta y abre [localhost](http://localhost:4173). Render sirve los archivos de `dist` directamente.
+[Documentación de sitios estáticos](https://render.com/docs/static-sites) · [Documentación de Web Services](https://render.com/docs/web-services)
 
-Consulta la [guía de sitios estáticos de Render](https://render.com/docs/static-sites) y la [configuración de la carpeta raíz](https://render.com/docs/monorepo-support).
+## Vista previa local
+
+Ejecuta `node server.mjs` desde la raíz y abre [http://localhost:4173](http://localhost:4173). El sitio funciona sin instalar paquetes.
+
+## Archivos
+
+- `dist/index.html` contiene la estructura y los textos en español.
+- `dist/app.js` contiene las fichas y los filtros.
+- `dist/translations-en.js` e `i18n.js` gestionan la versión en inglés.
+- `dist/assets/` contiene las ilustraciones y el CV preparado para publicación.
